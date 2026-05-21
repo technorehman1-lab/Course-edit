@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premium Courses Store</title>
+  <style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    min-height:100vh;
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:30px;
+    font-size:35px;
+    font-weight:bold;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    box-shadow:0 0 20px rgba(0,0,0,0.5);
+    letter-spacing:1px;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:40px 0;
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap:25px;
+}
+
+.card{
+    background: rgba(255,255,255,0.08);
+    border-radius:20px;
+    padding:30px;
+    text-align:center;
+    backdrop-filter: blur(15px);
+    box-shadow:0 0 25px rgba(0,0,0,0.4);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow:0 0 35px rgba(255,255,255,0.15);
+}
+
+.card h2{
+    color:#facc15;
+    margin-bottom:20px;
+    font-size:24px;
+}
+
+.price{
+    font-size:28px;
+    color:#22c55e;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+button{
+    padding:12px 30px;
+    border:none;
+    border-radius:30px;
+    background: linear-gradient(45deg,#f59e0b,#ef4444);
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform: scale(1.08);
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    color:#aaa;
+}
+</style>
+ </head>
+ <body>
+  <header>PREMIUM COURSES STORE</header>
+  <div class="container">
+   <div class="card">
+    <h2>YouTube Automation</h2>
+    <div class="price">Rs. 700</div>
+    <button onclick="buy()">Buy Now</button>
+   </div>
+   <div class="card">
+    <h2>YouTube Cartoon Automation</h2>
+    <div class="price">Rs. 799</div>
+    <button onclick="buy()">Buy Now</button>
+   </div>
+   <div class="card">
+    <h2>YouTube Cartoon Automation Pro</h2>
+    <div class="price">Rs. 799</div>
+    <button onclick="buy()">Buy Now</button>
+   </div>
+   <div class="card">
+    <h2>How To Create Website Course</h2>
+    <div class="price">Rs. 1600</div>
+    <button onclick="buy()">Buy Now</button>
+   </div>
+   <div class="card">
+    <h2>If You Want Website, Message Me</h2>
+    <div class="price">Rs. 2000</div>
+    <button onclick="buy()">Buy Now</button>
+   </div>
+   <div class="card">
+    <h2>How to do trading a to z</h2>
+    <div class="price">Rs. 1499</div>
+    <button onclick="buy()">Buy Now</button>
+   </div>
+  </div>
+  <div class="card">
+    <h2>Pinterest Course</h2>
+    <div class="price">Rs. 500</div>
+    <button onclick="buy()">Buy Now</button>
+</div>
+  <footer>© 2026 Premium Digital Store</footer>
+  <script>
+function buy(){
+    window.open("https://wa.link/27r3df", "_blank");
+}
+</script>
+ </body>
+</html>
